@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 4 — Productivity Hub (Themed)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo-area">
+      <div class="logo-dot"></div>
+      <span class="logo-text">Productivity Hub</span>
+    </div>
+
+    <div class="header-actions">
+      <span class="theme-label">Theme:</span>
+      <button id="toggleBtn" class="theme-toggle">
+        🌞 Light
+      </button>
+    </div>
+  </header>
+
+  <main class="content">
+    <!-- Hero / intro card -->
+    <section class="hero card">
+      <h1>Welcome back 👋</h1>
+      <p>
+        Plan your day, track your tasks, and stay focused.
+        Switch between <strong>Light</strong> and <strong>Dark</strong> modes
+        using the toggle above.
+      </p>
+      <button class="primary-btn">Start a new task</button>
+    </section>
+
+    <!-- Grid of cards -->
+    <section class="grid">
+      <article class="card">
+        <h2>Today’s Focus</h2>
+        <ul>
+          <li>✅ Finish UI for Theme Project</li>
+          <li>⏳ Review JavaScript notes</li>
+          <li>🧠 Practice 3 coding problems</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Quick Stats</h2>
+        <p><strong>Tasks completed:</strong> 5</p>
+        <p><strong>In progress:</strong> 2</p>
+        <p><strong>Breaks taken:</strong> 3 ☕</p>
+      </article>
+
+      <article class="card">
+        <h2>Notes</h2>
+        <p class="note">
+          Try experimenting with <strong>SCSS</strong> mixins and variables
+          to keep styles clean and reusable.
+        </p>
+        <p class="note">
+          Idea: Add animations when switching themes.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Productivity Hub — Built with HTML, CSS Variables & JS
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>
